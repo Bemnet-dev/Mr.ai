@@ -1,0 +1,303 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #f4f5f1;
+  color: #171717;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+button,
+input,
+textarea {
+  font-family: Arial, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font-size: 15px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #171717;
+  border-radius: 8px;
+  background: #171717;
+  color: #fff;
+  padding: 10px 14px;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #c8cbc2;
+  border-radius: 8px;
+  background: #fff;
+  color: #171717;
+  padding: 11px 12px;
+}
+
+textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  border-right: 1px solid #d7d9d1;
+  background: #ffffff;
+  padding: 22px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.brand-row h1 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.brand-row span {
+  border: 1px solid #c8cbc2;
+  border-radius: 999px;
+  padding: 5px 9px;
+  color: #4b5148;
+  font-size: 13px;
+}
+
+.secondary-button {
+  background: #fff;
+  color: #171717;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.account-panel,
+.chat-list {
+  display: grid;
+  gap: 12px;
+}
+
+.account-email {
+  overflow: hidden;
+  color: #333;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.auth-form {
+  display: grid;
+  gap: 10px;
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.auth-tabs button {
+  background: #fff;
+  color: #171717;
+}
+
+.auth-tabs button.active {
+  background: #235347;
+  border-color: #235347;
+  color: #fff;
+}
+
+.form-message,
+.muted {
+  margin: 0;
+  color: #687066;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.section-label {
+  color: #687066;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.chat-list-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 38px;
+  gap: 8px;
+}
+
+.chat-list-item button:first-child {
+  overflow: hidden;
+  background: #f4f5f1;
+  color: #171717;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chat-list-item.selected button:first-child {
+  border-color: #235347;
+  background: #e7f0eb;
+}
+
+.delete-button {
+  padding: 0;
+  background: #fff;
+  color: #8d1d1d;
+}
+
+.chat-area {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  min-height: 100vh;
+}
+
+.chat-header {
+  border-bottom: 1px solid #d7d9d1;
+  background: #ffffff;
+  padding: 22px 28px;
+}
+
+.chat-header h2 {
+  margin: 0 0 4px;
+  font-size: 24px;
+}
+
+.chat-header p {
+  margin: 0;
+  color: #687066;
+}
+
+.messages-panel {
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px;
+}
+
+.empty-state {
+  margin: auto;
+  max-width: 520px;
+  text-align: center;
+}
+
+.empty-state h3 {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #687066;
+}
+
+.message {
+  max-width: 860px;
+  width: 100%;
+}
+
+.message.user {
+  align-self: flex-end;
+  max-width: 700px;
+}
+
+.message-label {
+  margin-bottom: 6px;
+  color: #687066;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.message-content {
+  border: 1px solid #d7d9d1;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 14px 16px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.message.user .message-content {
+  border-color: #235347;
+  background: #235347;
+  color: #fff;
+}
+
+.message-content p:first-child {
+  margin-top: 0;
+}
+
+.message-content p:last-child {
+  margin-bottom: 0;
+}
+
+.message-content pre {
+  overflow: auto;
+  border-radius: 8px;
+  background: #171717;
+  color: #f8f8f8;
+  padding: 14px;
+}
+
+.composer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 120px;
+  gap: 12px;
+  border-top: 1px solid #d7d9d1;
+  background: #ffffff;
+  padding: 18px 28px;
+}
+
+.composer button {
+  min-height: 48px;
+}
+
+@media (max-width: 820px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #d7d9d1;
+  }
+
+  .chat-area {
+    min-height: 70vh;
+  }
+
+  .composer {
+    grid-template-columns: 1fr;
+  }
+}
